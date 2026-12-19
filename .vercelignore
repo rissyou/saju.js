@@ -1,0 +1,6 @@
+node_modules
+.env
+.env.local
+README.md
+server.mjs
+.env.example

@@ -1,0 +1,14 @@
+{
+  "name": "saju-site",
+  "private": true,
+  "description": "사주 만세력 + AI 풀이",
+  "type": "commonjs",
+  "engines": { "node": ">=20.12" },
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0"
+  }
+}
