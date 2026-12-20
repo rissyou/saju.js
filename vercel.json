@@ -1,4 +1,5 @@
 {
+  "framework": null,
   "functions": {
     "api/reading.mjs": { "maxDuration": 60, "includeFiles": "{saju.js,prompt.js}" }
   }
