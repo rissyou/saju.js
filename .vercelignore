@@ -4,3 +4,4 @@ node_modules
 README.md
 server.mjs
 .env.example
+docs
